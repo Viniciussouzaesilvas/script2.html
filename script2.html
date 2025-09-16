@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Lista de compras</h1>
+
+    <input id="item" />
+    <button onclick="adicionarItens()">Adicionar</button>
+
+    <ul id="Lista"> 
+        <li>Arroz</li>
+        <li>Feijão</li>
+    </ul>
+
+    <script>
+        function adicionarItens(){
+            let Lista = document.getElementById("Lista");
+            let item = document.getElementById("item"); 
+
+            if(item.value !== ""){
+                let li = document.createElement("li"); 
+                li.textContent = item.value;
+
+                Lista.appendChild(li); 
+            } 
+        }
+    </script>
+</body>
+</html>
